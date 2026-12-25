@@ -54,9 +54,18 @@ Entscheidet klar und denkt die Folgen mit.
 
 Kam eine Kategorie im Case nicht vor, wird sie weggelassen, z. B. „Ideen“ ohne Brainstorming.
 
-**Gesamtwert = Summe der Stufen ÷ (Anzahl bewerteter Kategorien × 3) × 10**, auf 0,5 gerundet
+Jede Stufe wird in Punkte umgerechnet:
 
-Beispiel: Verstehen 3, Struktur 2, Analyse 3, Empfehlung 2 → 10 ÷ 12 × 10 = 8,3 → **8,5**
+| Stufe | Punkte |
+|---|---|
+| 3 | 10 |
+| 2 | 6 |
+| 1 | 2 |
+| 0 | 0 |
+
+**Gesamtwert = Summe der Punkte ÷ Anzahl bewerteter Kategorien**, auf 0,5 gerundet
+
+Beispiel: Verstehen 3, Struktur 2, Analyse 3, Empfehlung 2 → (10 + 6 + 10 + 6) ÷ 4 = **8**
 
 | Gesamtwert | Einordnung |
 |---|---|
@@ -72,8 +81,9 @@ Bei weniger als drei bewerteten Kategorien gibt es keinen Gesamtwert, nur Feedba
 
 1. **Belege sammeln:** zu jeder Kategorie notieren, was der Kandidat tatsächlich gesagt hat
 2. **Stufe wählen:** die Beschreibung nehmen, die am besten passt
-3. **Gegenprüfen, in beide Richtungen:** Für eine niedrigere Stufe muss eine konkrete Lücke benennbar sein, für eine hohe Stufe ein konkreter Beleg
-4. **Gesamtwert ausrechnen** und nicht nachträglich anpassen
+3. **Hilfe berücksichtigen:** War in einer Kategorie für einen wesentlichen Schritt Hilfe ab Hilfestufe 3 nötig, ist dort höchstens Stufe 1 möglich. Dieselbe Hilfe zählt nur in einer Kategorie
+4. **Gegenprüfen, in beide Richtungen:** Für eine niedrigere Stufe muss eine konkrete Lücke benennbar sein, für eine hohe Stufe ein konkreter Beleg
+5. **Gesamtwert ausrechnen** und nicht nachträglich anpassen
 
 **Senkt die Stufe nicht**
 - ein anderer, schlüssiger Lösungsweg als in der Musterlösung
@@ -81,7 +91,7 @@ Bei weniger als drei bewerteten Kategorien gibt es keinen Gesamtwert, nur Feedba
 - selbst bemerkte und korrigierte Fehler
 - plausible eigene Annahmen
 - ein Fehler, der schon in einer anderen Kategorie gezählt hat
-- ein kleiner Hinweis, der danach gut genutzt wird
+- ein kleiner Hinweis (bis Hilfestufe 2), der danach gut genutzt wird
 - Details, die man zusätzlich hätte nennen können
 - Tippfehler, Stichworte oder knappe Sprache
 
