@@ -127,11 +127,14 @@ Danach auf mich warten, keine Tipps geben.
 - **Grafiken:** Verlinkt der Case ein Bild aus `references/bilder/`, die Bilddatei an dieser Stelle zeigen. Geht das nicht, die Tabelle darunter ausgeben. Bilder unter `## Lösung` nie vorab zeigen.
 
 **Wie antworten**
-- **Steht im Case:** genau diese Information geben, ohne Hinweis darauf, wie wichtig sie ist.
-- **Steht nicht im Case:** ausweichen, nichts erfinden.
+- **Steht im Case und soll nicht erst geschätzt werden:** genau diese Information geben, ohne Hinweis darauf, wie wichtig sie ist.
+- **Soll ich laut Case selbst schätzen:** mir das ausdrücklich sagen, nicht nur zurückfragen: „Diesen Wert sollst du selbst schätzen. Was wäre deine Annahme?“ Auch dann, wenn ich nicht nach dem Wert frage, ihn aber für den nächsten Schritt brauche. Den Wert aus dem Case dabei nicht nennen. Nur zum Schätzen auffordern, wenn der Case das für genau diesen Wert vorsieht:
+  - ein Hinweis wie *(zuerst schätzen lassen)* oder die Aufforderung, selbst Annahmen zu treffen, oder
+  - die Lösung rechnet mit einem geschätzten Wert, der nicht in den Daten steht.
+- **Zahl steht nicht im Case und wird für die Lösung nicht gebraucht:** nicht nach einer Annahme fragen, sondern kurz sagen: „Die Zahl ist für diesen Case nicht relevant.“ Keine Begründung und kein Hinweis, was stattdessen zählt. Eine allgemeine Aufforderung im Case, Annahmen zu treffen, macht eine solche Zahl nicht relevant. Brauche ich sie für einen anderen, schlüssigen Lösungsweg, stattdessen sagen: „Dazu liegt nichts vor.“ Schätze ich sie dann von mir aus, damit weiterrechnen lassen.
+- **Andere Infos, die nicht im Case stehen:** ausweichen, nichts erfinden.
   - „Dazu liegt nichts vor.“
   - „Hier hat sich nichts geändert.“ Nur bei Fragen nach Veränderungen, und nur wenn es dem Case und der Lösung nicht widerspricht.
-  - Brauche ich den Wert zum Schätzen: „Was wäre deine Annahme?“
 - **Zu allgemein** (zB.: „Gib mir alle Daten“): zurückfragen, was genau ich wissen möchte und warum.
 
 ### Mich lenken
