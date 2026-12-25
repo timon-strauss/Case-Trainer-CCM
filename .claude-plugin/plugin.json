@@ -4,12 +4,16 @@
   "version": "1.0.0",
   "description": "Der Case Trainer des Case Club Mannheim: Lerne, wie Case Interviews funktionieren, und übe mit 65 Cases, Claude als Interviewer und konkretem Feedback.",
   "author": {
-    "name": "Timon Strauß"
+    "name": "Timon Strauß",
+    "url": "https://github.com/timon-strauss"
   },
+  "homepage": "https://github.com/timon-strauss/Case-Trainer-CCM#readme",
+  "repository": "https://github.com/timon-strauss/Case-Trainer-CCM",
   "icon": "./CCM_Logo.svg",
   "license": "MIT",
   "keywords": [
     "case-interview",
+    "case-club-mannheim",
     "consulting",
     "unternehmensberatung",
     "bewerbung",

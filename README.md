@@ -13,7 +13,19 @@ Einfach im Chat losschreiben, der passende Skill wird automatisch genutzt.
 
 ## Installation
 
-Die Datei `case-trainer-ccm.zip` in Claude als Plugin hochladen und aktivieren. Danach einen neuen Chat starten.
+Das Plugin liegt auf GitHub: [timon-strauss/Case-Trainer-CCM](https://github.com/timon-strauss/Case-Trainer-CCM)
+
+**Claude Code:** Diesen Befehl im Terminal ausführen:
+
+```bash
+claude plugin install case-trainer --marketplace timon-strauss/Case-Trainer-CCM
+```
+
+Benötigt Claude Code ab Version 2.1.275 (Update mit `claude update`).
+
+**Claude App (Web oder Desktop):** Unter **Plugins → Add → Add marketplace** `timon-strauss/Case-Trainer-CCM` eintragen und dann „Case Trainer CCM“ hinzufügen.
+
+Danach einen neuen Chat starten.
 
 ## So läuft ein Case ab
 
@@ -40,8 +52,10 @@ Beispiel: „Gib mir einen Pricing-Case, Schwierigkeit 2, interviewer-led.“
 ## Aufbau
 
 ```
-Case Trainer CCM/
-├── .claude-plugin/plugin.json
+Case-Trainer-CCM/
+├── .claude-plugin/
+│   ├── marketplace.json
+│   └── plugin.json
 ├── CCM_Logo.svg
 ├── LICENSE
 ├── README.md

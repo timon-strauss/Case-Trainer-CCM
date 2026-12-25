@@ -1,0 +1,15 @@
+{
+  "name": "case-club-mannheim",
+  "description": "Plugins des Case Club Mannheim (CCM)",
+  "owner": {
+    "name": "Timon Strauß"
+  },
+  "plugins": [
+    {
+      "name": "case-trainer",
+      "displayName": "Case Trainer CCM",
+      "source": "./",
+      "description": "Der Case Trainer des Case Club Mannheim: Lerne, wie Case Interviews funktionieren, und übe mit 65 Cases, Claude als Interviewer und konkretem Feedback."
+    }
+  ]
+}
