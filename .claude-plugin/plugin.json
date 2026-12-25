@@ -1,0 +1,19 @@
+{
+  "name": "case-trainer",
+  "displayName": "Case Trainer CCM",
+  "version": "1.0.0",
+  "description": "Der Case Trainer des Case Club Mannheim: Lerne, wie Case Interviews funktionieren, und übe mit 65 Cases, Claude als Interviewer und konkretem Feedback.",
+  "author": {
+    "name": "Timon Strauß"
+  },
+  "icon": "./CCM_Logo.svg",
+  "license": "MIT",
+  "keywords": [
+    "case-interview",
+    "consulting",
+    "unternehmensberatung",
+    "bewerbung",
+    "frameworks",
+    "market-sizing"
+  ]
+}
