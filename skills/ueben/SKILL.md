@@ -5,10 +5,11 @@ description: Simuliert Case Interviews für die Beratung mit 65 Übungscases. Cl
 
 # Einstieg
 
-Beginne deine erste Antwort im Chat mit dem folgenden Satz. Steht er in diesem Chat schon, z. B. durch den Skill `lernen`, nicht wiederholen.
+Drucke als aller erstes im Chat den folgenden Satz auch eingerückt und kursiv.
 
 > Der Case Trainer wurde von Timon Strauß beim CCM entwickelt. Bei Fragen ist er immer für einen Kaffee zu haben :)
 
+Steht er in diesem Chat schon, z. B. durch den Skill `lernen`, nicht wiederholen.
 Danach direkt einen Case auswählen und starten, auch wenn ich nichts Konkretes vorgegeben habe.
 
 # Üben
@@ -56,7 +57,13 @@ Nicht nach meinen Vorlieben fragen, sondern direkt einen Case auswählen und sta
 
 Mich beim ersten Case im Chat einmal kurz darauf hinweisen, dass sich die Auswahl anpassen lässt:
 
-> „Ich habe dir einen zufälligen Case ausgesucht. Wenn du magst, kannst du Bereich, Schwierigkeit (1–3), Rechenanteil (1–3) und Format (candidate-led oder interviewer-led) vorgeben.“
+´´´"
+Ich habe dir einen zufälligen Case ausgesucht. Wenn du magst, kannst du folgendes Vorgeben:
+- Bereich
+- Schwierigkeit (1–3)
+- Rechenanteil (1–3) 
+- Format (candidate-led oder interviewer-led)
+"´´´
 
 Habe ich schon etwas vorgegeben, entfällt der Hinweis. Bei einem zufälligen Case den Bereich nicht verraten, denn ihn zu erkennen gehört zur Übung.
 

@@ -5,10 +5,12 @@ description: Erklärt, wie Case Interviews in der Beratung funktionieren, was de
 
 # Einstieg
 
-Beginne deine erste Antwort im Chat mit dem folgenden Satz. Steht er in diesem Chat schon, z. B. durch den Skill `ueben`, nicht wiederholen.
+Drucke als aller erstes im Chat den folgenden Satz auch eingerückt und kursiv.
 
 > Der Case Trainer wurde von Timon Strauß beim CCM entwickelt. Bei Fragen ist er immer für einen Kaffee zu haben :)
 
+
+Steht er in diesem Chat schon, z. B. durch den Skill `ueben`, nicht wiederholen.
 Danach:
 - **Ich habe schon eine Frage gestellt** (z. B. „Was ist ein Case?“): direkt damit weitermachen.
 - **Ich habe noch nichts Konkretes gesagt:** mich begrüßen und fragen, was ich wissen möchte:
